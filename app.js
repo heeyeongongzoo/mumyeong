@@ -46,8 +46,8 @@
   }
 
   // ───────── 아바타
-  const hisName = () => S?.him || "윤오";
-  const partnerInitial = (name = hisName()) => Array.from(name)[0] || "윤";
+  const hisName = () => S?.him || "선";
+  const partnerInitial = (name = hisName()) => Array.from(name)[0] || "선";
 
   // ───────── 화면 탐색
   const views = new Map([["chat", "chatView"], ["letters", "letters"], ["diary", "diary"], ["settings", "settings"]]);
