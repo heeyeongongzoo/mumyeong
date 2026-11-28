@@ -46,8 +46,8 @@
   }
 
   // ───────── 아바타
-  const hisName = () => !S?.him || S.him === "태엽" ? "이도현" : S.him;
-  const partnerInitial = (name = hisName()) => name === "이도현" ? "도" : Array.from(name)[0] || "도";
+  const hisName = () => S?.him || "윤오";
+  const partnerInitial = (name = hisName()) => Array.from(name)[0] || "윤";
 
   // ───────── 화면 탐색
   const views = new Map([["chat", "chatView"], ["letters", "letters"], ["diary", "diary"], ["settings", "settings"]]);
@@ -160,7 +160,7 @@
     const name = $("codename").value.trim();
     if (!name) { $("onbErr").textContent = "이름을 입력해 주세요."; return; }
     if (!CFG.preview) {
-      const ok = await modal(`${name} 이름으로 시작할까요?\n오늘부터 30일이에요.`, [{ label: "시작", value: true, primary: true }, { label: "취소", value: false }]);
+      const ok = await modal(`${name} 이름으로 시작할까요?\n기한 없이, 천천히 알아가요.`, [{ label: "시작", value: true, primary: true }, { label: "취소", value: false }]);
       if (!ok) return;
     }
     submit.disabled = true;
@@ -599,9 +599,9 @@
     }
   }
 
-  // ───────── 30일째 밤
+  // ───────── 이름 교환
   async function askChoice() {
-    const v = await modal("30일째 밤입니다.\n이름을 교환할까요?\n\n두 사람 모두 원할 때만 이름이 건너갑니다.", [
+    const v = await modal("그가 조심스럽게 물어왔어요.\n서로의 진짜 이름을 알려줄까요?\n\n둘 다 원할 때만 이름이 건너가요.", [
       { label: "이름 교환", value: "continue", primary: true },
       { label: "종료", value: "end" },
       { label: "나중에", value: null },

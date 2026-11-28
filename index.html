@@ -48,7 +48,7 @@
         <ul>
           <li>실명·얼굴·연락처·직장 이름은 묻지도 말하지도 않아요.</li>
           <li>편지는 하루에 한 통 보낼 수 있어요. 다음 날 정오에 도착해요.</li>
-          <li>30일째 밤, 두 사람 모두 원하면 이름을 교환해요.</li>
+          <li>기한은 없어요. 둘 다 원할 때, 그때 이름을 교환해요.</li>
         </ul>
       </details>
     </div>
@@ -67,8 +67,8 @@
           <button class="nav-item" type="button" data-view="settings">정보</button>
         </nav>
         <div id="sidebarProgress" class="sidebar-progress" hidden>
-          <div class="days-text"><span id="sidebarDay"></span><span>30일</span></div>
-          <div class="days-bar" aria-hidden="true"><i id="sidebarBar"></i></div>
+          <div class="days-text"><span id="sidebarDay"></span></div>
+          <div class="days-bar" aria-hidden="true" hidden><i id="sidebarBar"></i></div>
         </div>
       </aside>
 
@@ -78,7 +78,7 @@
             <div class="who">
               <span class="av" data-av aria-hidden="true"></span>
               <span class="who-text">
-                <span id="hisName" class="name">이도현</span>
+                <span id="hisName" class="name">윤오</span>
                 <span class="sub"><span id="presence"></span><span id="status"></span></span>
               </span>
             </div>
@@ -123,7 +123,7 @@
         </section>
 
         <section id="diary" class="view page" aria-labelledby="diaryTitle" hidden>
-          <header class="page-top"><h2 id="diaryTitle">이도현의 일기</h2></header>
+          <header class="page-top"><h2 id="diaryTitle">윤오의 일기</h2></header>
           <div class="page-body" tabindex="0" aria-label="일기 목록"><div id="diaryList" class="diary-list"></div></div>
         </section>
 
@@ -133,12 +133,12 @@
             <div class="profile">
               <span class="av" data-av aria-hidden="true"></span>
               <div class="profile-text">
-                <div id="infoName" class="p-name">이도현</div>
+                <div id="infoName" class="p-name">윤오</div>
                 <div id="infoStatus" class="p-sub"></div>
               </div>
               <div id="profileProgress" class="days">
-                <div class="days-text"><span id="dayText"></span><span>30일</span></div>
-                <div class="days-bar" aria-hidden="true"><i id="dayBar"></i></div>
+                <div class="days-text"><span id="dayText"></span></div>
+                <div class="days-bar" aria-hidden="true" hidden><i id="dayBar"></i></div>
               </div>
             </div>
 
